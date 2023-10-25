@@ -40,14 +40,12 @@ while cap.isOpened():
         # Display the annotated frame
         cv2.imshow("YOLOv8 Tracking", annotated_frame)
 
-        # Break the loop if 'q' is pressed
         if cv2.waitKey(1) & 0xFF == ord("q"):
             break
     else:
-        # Break the loop if the end of the video is reached
         break
 
 cap.release()
 cv2.destroyAllWindows()
 
-print("Total objects detected:", object_count)
+print("Total objects detected:", len(counter))
